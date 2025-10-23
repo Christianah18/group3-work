@@ -11,7 +11,7 @@ function changeText() {
 
 
     let words = text.trim().split(/\s+/);
-    let word =value.trim() === "" ? 0 : words.length;
+    let word =text.trim() === "" ? 0 : words.length;
     document.getElementById("words").innerHTML =words;
 
 
