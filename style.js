@@ -10,7 +10,10 @@ function changeText() {
     input.value = text;
 
 
-    let words = text.trim().split(/\s+/).filter(w => w.length > 0);
+    let words = text.trim().split(/\s+/);
+    let word =value.trim() === "" ? 0 : words.length;
+    document.getElementById("words").innerHTML =words;
+
 
     document.getElementById("words").innerHTML = words.length;
 
